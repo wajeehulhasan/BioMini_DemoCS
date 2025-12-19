@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|d:\\new folder\\biosys\\xperix\\biomini\\samples\\biomini_democs\\biomini_example.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|solutionrelative:biomini_example.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|d:\\new folder\\biosys\\xperix\\biomini\\samples\\biomini_democs\\biomini_userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|solutionrelative:biomini_userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\biomini_example.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|solutionrelative:biomini_example.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|solutionrelative:usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\biomini_enroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|solutionrelative:biomini_enroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\biomini_userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|solutionrelative:biomini_userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C11D8B-87FC-4E58-9C96-66035658A2C5}|BioMini_DemoCS.csproj|solutionrelative:changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Biomini_Example.cs [Design]",
+              "DocumentMoniker": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_Example.cs",
+              "RelativeDocumentMoniker": "Biomini_Example.cs",
+              "ToolTip": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_Example.cs [Design]",
+              "RelativeToolTip": "Biomini_Example.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:22:44.097Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\UserSession.cs",
+              "RelativeDocumentMoniker": "UserSession.cs",
+              "ToolTip": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\UserSession.cs",
+              "RelativeToolTip": "UserSession.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:41:54.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Biomini_Enroll.cs",
+              "DocumentMoniker": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_Enroll.cs",
+              "RelativeDocumentMoniker": "Biomini_Enroll.cs",
+              "ToolTip": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_Enroll.cs",
+              "RelativeToolTip": "Biomini_Enroll.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAkwLsBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:47:18.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAF0DAAAAAAAAAAAowGkDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:11:03.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Biomini_UserInfo.cs",
+              "DocumentMoniker": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_UserInfo.cs",
+              "RelativeDocumentMoniker": "Biomini_UserInfo.cs",
+              "ToolTip": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_UserInfo.cs",
+              "RelativeToolTip": "Biomini_UserInfo.cs",
+              "ViewState": "AgIAAHoCAAAAAAAAAAAuwIwCAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T12:33:55.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Biomini_UserInfo.cs [Design]",
+              "DocumentMoniker": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_UserInfo.cs",
+              "RelativeDocumentMoniker": "Biomini_UserInfo.cs",
+              "ToolTip": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_UserInfo.cs [Design]",
+              "RelativeToolTip": "Biomini_UserInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:04:43.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Biomini_Example.cs",
+              "DocumentMoniker": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_Example.cs",
+              "RelativeDocumentMoniker": "Biomini_Example.cs",
+              "ToolTip": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\Biomini_Example.cs",
+              "RelativeToolTip": "Biomini_Example.cs",
+              "ViewState": "AgIAAKAFAAAAAAAAAAAYwKMFAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:54:56.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChangePassword.cs",
+              "DocumentMoniker": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\ChangePassword.cs",
+              "RelativeDocumentMoniker": "ChangePassword.cs",
+              "ToolTip": "D:\\New folder\\biosys\\Xperix\\BioMini\\samples\\BioMini_DemoCS\\ChangePassword.cs",
+              "RelativeToolTip": "ChangePassword.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAIwEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:19:47.237Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

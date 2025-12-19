@@ -1,0 +1,59 @@
+C:\Program Files\Xperix\BioMini\Bin\x64\BioMini_DemoCS.exe.config
+C:\Program Files\Xperix\BioMini\Bin\x64\BioMini_DemoCS.exe
+C:\Program Files\Xperix\BioMini\Bin\x64\BioMini_DemoCS.pdb
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.AssemblyReference.cache
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.BiominiExampe_CSharp.resources
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.Properties.Resources.resources
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.Biomini_Enroll.resources
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.Biomini_UserInfo.resources
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.GenerateResource.cache
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.CoreCompileInputs.cache
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_.8F0B0253.Up2Date
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.exe
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.pdb
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\Bin\x64\BioMini_DemoCS.exe.config
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\Bin\x64\BioMini_DemoCS.exe
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\Bin\x64\BioMini_DemoCS.pdb
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.AssemblyReference.cache
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.BiominiExampe_CSharp.resources
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.Properties.Resources.resources
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.Biomini_Enroll.resources
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.Biomini_UserInfo.resources
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.GenerateResource.cache
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.CoreCompileInputs.cache
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_.8F0B0253.Up2Date
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.exe
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.pdb
+C:\Users\nouman.khan\Downloads\biominixperis\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.MainForm.resources
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.MainForm.resources
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\Bin\x64\BioMini_DemoCS.exe.config
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\Bin\x64\BioMini_DemoCS.exe
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\Bin\x64\BioMini_DemoCS.pdb
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.AssemblyReference.cache
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.BiominiExampe_CSharp.resources
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.MainForm.resources
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.Properties.Resources.resources
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.Biomini_Enroll.resources
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.Biomini_UserInfo.resources
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.GenerateResource.cache
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.CoreCompileInputs.cache
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_.8F0B0253.Up2Date
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.exe
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.pdb
+C:\Users\nouman.khan\Downloads\latestbiomini\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.ChangePassword.resources
+C:\Program Files\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.ChangePassword.resources
+D:\New folder\biosys\Xperix\BioMini\Bin\x64\BioMini_DemoCS.exe.config
+D:\New folder\biosys\Xperix\BioMini\Bin\x64\BioMini_DemoCS.exe
+D:\New folder\biosys\Xperix\BioMini\Bin\x64\BioMini_DemoCS.pdb
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.AssemblyReference.cache
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.BiominiExampe_CSharp.resources
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.ChangePassword.resources
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.MainForm.resources
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.Properties.Resources.resources
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.Biomini_Enroll.resources
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\Xperix.Biomini_UserInfo.resources
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.GenerateResource.cache
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.csproj.CoreCompileInputs.cache
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_.8F0B0253.Up2Date
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.exe
+D:\New folder\biosys\Xperix\BioMini\samples\BioMini_DemoCS\obj\Debug\BioMini_DemoCS.pdb
